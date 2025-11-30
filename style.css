@@ -1,0 +1,18 @@
+.fa-solid{
+    color: rgb(223, 12, 12);
+    font-size: 20px;
+    
+}
+.fa-regular
+{
+    color: rgb(223, 49, 49);
+    font-size: 20px;
+}
+ul{
+    color: rgb(14, 24, 0);
+    font-size: 30px;
+    font-style: italic;
+}
+body{
+    background-color: rgb(197, 176, 229);
+}
